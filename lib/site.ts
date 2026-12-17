@@ -6,11 +6,8 @@ export const SITE = {
     "PS Technology Solutions is a Chennai-based IT services and consulting company building custom software, cloud and DevOps, automation, cybersecurity, data and managed IT support for businesses that move fast.",
   email: "admin@pstechnologysolutions.in",
   address: {
-    full: "PS Technology Solutions, No.8/25A, Kuppusami Street, Vetri Nagar, Chennai, Tamil Nadu, 600082",
-    street: "No.8/25A, Kuppusami Street, Vetri Nagar",
     city: "Chennai",
     region: "Tamil Nadu",
-    postalCode: "600082",
     country: "IN",
   },
 } as const;
