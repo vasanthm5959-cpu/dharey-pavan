@@ -302,12 +302,6 @@ export function Contact() {
                 <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
               </dd>
             </div>
-            <div>
-              <dt>Address</dt>
-              <dd>
-                <address>{SITE.address.full}</address>
-              </dd>
-            </div>
           </dl>
         </div>
         <div className="form-card reveal">
@@ -337,7 +331,6 @@ export function Footer() {
         </nav>
         <div className="footer-contact">
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-          <address>{SITE.address.full}</address>
         </div>
       </div>
       <div className="wrap footer-bottom">
